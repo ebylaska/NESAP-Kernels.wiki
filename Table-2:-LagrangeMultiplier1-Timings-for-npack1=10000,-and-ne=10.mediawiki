@@ -1,3 +1,9 @@
+System: Eric's MacBook Pro laptop, 2.6 GHz Intel Core i5, 1 processor, 2 cores, L2 Cache per core 256 KB, L3 Cache 3 MB, Memory 8GB
+
+Compiler: mpif90 -v, Using built-in specs., COLLECT_GCC=/usr/local/bin/gfortran, COLLECT_LTO_WRAPPER=/usr/local/libexec/gcc/x86_64-apple-darwin13.1.0/4.9.0/lto-wrapper, Target: x86_64-apple-darwin13.1.0, Configured with: ../gcc-4.9.0/configure --enable-languages=fortran, Thread model: posix, gcc version 4.9.0 (GCC) 
+
+MPI: mpirun (Open MPI) 1.6
+
  Nthr Np  npack1  ne           LMult       ffm_mult       fmf_mult 
     1  1   10000  10    0.331722E-02   0.289153E-02   0.405412E-03
     2  1   10000  10    0.344826E-02   0.219712E-02   0.386052E-03
