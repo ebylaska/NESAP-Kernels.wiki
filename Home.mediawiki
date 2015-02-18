@@ -9,6 +9,7 @@ Compiler: mpif90 -v, Using built-in specs., COLLECT_GCC=/usr/local/bin/gfortran,
 
 MPI: mpirun (Open MPI) 1.6
 
+Test1: Small PW, Larger ne
  Nthr Np  npack1  ne           LMult       ffm_mult       fmf_mult
     1  1    1500 100    0.380821E-01   0.353230E-01   0.146312E-02
     2  1    1500 100    0.262607E-01   0.228707E-01   0.153663E-02
