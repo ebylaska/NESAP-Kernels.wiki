@@ -32,8 +32,6 @@ Compiler: mpiifort -v mpiifort for the Intel(R) MPI Library 5.0 Update 3 for Lin
 MPI: mpirun (Intel MPI) Intel(R) MPI Library for Linux* OS, Version 5.0 Update 3 Build 20150128 
 
  Nthr Np  npack1  ne           LMult       ffm_mult       fmf_mult 
-
-
     1  1   10000  10    0.129972E-02   0.974197E-03   0.281634E-03
     2  1   10000  10    0.687165E-03   0.492215E-03   0.151248E-03
     3  1   10000  10    0.968046E-03   0.632715E-03   0.287280E-03
@@ -42,9 +40,6 @@ MPI: mpirun (Intel MPI) Intel(R) MPI Library for Linux* OS, Version 5.0 Update 3
     6  1   10000  10    0.693049E-03   0.478168E-03   0.157728E-03
     7  1   10000  10    0.640469E-03   0.386429E-03   0.136433E-03
     8  1   10000  10    0.841212E-03   0.661769E-03   0.111876E-03
-                        
-
-
 
     1  2    5000  10    0.783567E-03   0.552077E-03   0.158753E-03
     2  2    5000  10    0.486460E-03   0.316348E-03   0.937128E-04
